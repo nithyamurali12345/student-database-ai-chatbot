@@ -10,6 +10,15 @@ The chatbot allows users to ask natural-language questions about student informa
 
 ---
 
+## System Architecture
+
+The following diagram illustrates the interaction between the FastAPI backend, LangGraph workflow, Gemini API and SQLite database.
+
+![Student Database AI Chatbot Architecture](student_database_ai_chatbot_architecture_refined%20(1).png)
+
+---
+
+
 ## Objectives
 
 The project demonstrates:
